@@ -1,0 +1,47 @@
+# Carpetas generadas por Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Uu]serSettings/
+[Rr]ecordings/
+
+# Archivos de proyectos de IDE (Visual Studio, Rider, VSCode)
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Metadatos de assets que Unity regenera
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Archivos de Rider/JetBrains
+.idea/
+
+# Archivos de compilación/exportación
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics / archivos de configuración generados
+crashlytics-build.properties
+
+# Assets de terceros que no deberías versionar (opcional, quítalo si sí quieres subirlo)
+# Assets/AssetStoreTools*
